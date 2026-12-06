@@ -2,6 +2,8 @@
 
 # Extracción, Transformación y Carga de Datos (ETL)
 
+https://andresfelipeoq.github.io/Extraccion-Transformacion-y-Carga-de-Datos-ETL-/
+
 **Sitio web interactivo con 8 unidades: de los fundamentos de ETL al gobierno de datos y el proyecto integrador.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -77,19 +79,6 @@ etl-datos/
 └── README.md      Documentación
 ```
 
-## Publicar en GitHub Pages
-
-1. Sube los cuatro archivos a la raíz de un repositorio público.
-2. En **Settings**, **Pages**, elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-3. El sitio quedará en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`.
-
-## Editar el contenido
-
-El texto está en el arreglo `DATA` de `script.js`. Cada tema tiene esta forma:
-
-```js
-L("Nombre del tema", "Qué es", "Por qué importa hacia el futuro")
-```
 
 ---
 
